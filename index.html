@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
     <div class="container">
@@ -13,26 +15,40 @@
                 <p>Enter Amount</p>
                 <input type="text" placeholder="100">
             </div>
-            <dov class="dropdown">
+            <div class="dropdown">
                 <div class="from">
                     <p>From</p>
                     <div class="select-container">
+                        <img src="https://flagsapi.com/US/flat/64.png" alt="">
                         <select name="from" id="">
-                            <option value="usd">USD</option>
+                            <option value="usd" selected>USD</option>
                             <option value="inr">INR</option>
+                            <option value="EUR">EUR</option>
+                            <option value="AUD">AUD</option>
                         </select>
                     </div>
-
                 </div>
+
+                <i class="fa-solid fa-arrow-right-arrow-left"></i>
+
                 <div class="to">
                     <p>To</p>
-                    <select name="to" id="">
-                        <option value="inr">INR</option>
-                        <option value="usd">USD</option>
-                    </select>
+                    <div class="select-container">
+                        <img src="https://flagsapi.com/IN/flat/64.png" alt="">
+                        <select name="to" id="">
+                            <option value="inr" selected>INR</option>
+                            <option value="usd">USD</option>
+                            <option value="EUR">EUR</option>
+                            <option value="AUD">AUD</option>
+                        </select>
+                    </div>
                 </div>
-            </dov>
+            </div>
+            <div class="msg">1USD = 80INR</div>
+            <button>Get Exchange Rate</button>
         </form>
     </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
